@@ -1,9 +1,9 @@
 ﻿# Tabela pública de encaminhamento
 
 **Actualizada em:** 2026-12-04
-**Rever até:** 2027-01-05
+**Rever até:** 2027-03-04
 
-**Edição pública:** separada do contexto pessoal em 2026-10-12. Revisão de 2026-12-04: releram-se as páginas oficiais da OpenAI (modelos, preços e escolha de modelo), do Claude (esforço e Fable), do Gemini (Deep Research) e do Microsoft Copilot (modos de conversa); as restantes fontes conservam a data da última revisão, indicada na lista de fontes.
+**Edição pública:** separada do contexto pessoal em 2026-10-12. Revisão completa de 2026-12-04: releram-se todas as páginas oficiais da lista de fontes.
 
 **Aplicação:** esta tabela contém critérios gerais. Usar apenas plataformas, planos e ferramentas permitidos nas instruções privadas da sessão e efectivamente disponíveis. A tabela pública não prova subscrições, acesso, saldo, modelo activo ou esforço activo. Sem um dado indispensável, pedir apenas esse dado.
 
@@ -66,7 +66,7 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 | Redacção longa, tradução ou revisão editorial | Claude > Claude Chat/Project > Claude incluído adequado à exigência > Medium; High quando a revisão o exigir, com Thinking conforme modelo. Usar ChatGPT Work/Codex quando for necessário produzir e validar o ficheiro final |
 | Programação curta e bem delimitada | ChatGPT > Work/Codex > GPT-6 Luna, se disponível; caso contrário GPT-6.1 Terra disponível > Medium [O3] |
 | Repositório ou pasta com várias etapas | manter a superfície onde o projecto já está; num projecto novo: ChatGPT > Work local/Codex > Sol de trabalho > High; usar Claude Cowork/Code quando o projecto já estiver nessa plataforma |
-| Muitos documentos ou contexto longo | Gemini > Gem com fontes > Pro disponível > Extended quando disponível; usar Claude Project quando o trabalho for sobretudo leitura, síntese e redacção |
+| Muitos documentos ou contexto longo | Gemini > Skills com ficheiros de referência (os Gems deixaram de ser utilizáveis e saem do Gemini em 2026-12-17; cada skill admite até 100 MB) ou ficheiros anexados à conversa > Pro disponível > Extended quando disponível [G5][G6]; usar Claude Project quando o trabalho for sobretudo leitura, síntese e redacção |
 | Processamento repetitivo e de baixo custo | ChatGPT > Work local/Codex > GPT-6 Luna, se disponível; caso contrário o modelo mais leve disponível > Low em tarefas pequenas e bem definidas; High como ponto de partida quando houver ambiguidade ou várias regras; ajustar apenas se a validação exigir [O1][O3] |
 | Criar ou editar Word | Microsoft Copilot > Word > selector disponível ou modelo não exposto > Chat/Draft/Rewrite conforme interface; usar ChatGPT Work/Codex quando forem necessários vários ficheiros, validação ou acabamento fora do Word |
 | Criar ou editar Excel | Microsoft Copilot > Excel > selector disponível ou modelo não exposto > análise disponível na aplicação; usar ChatGPT Work/Codex quando forem necessários scripts, tratamento em lote ou validação técnica |
@@ -78,7 +78,7 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 | Dados que não podem sair do computador | Indicar brevemente: sem uma instalação local expressamente validada nas instruções privadas, não existe rota operacional. Não enviar para qualquer serviço cloud, incluindo Gemini, ChatGPT, Claude e Microsoft Copilot |
 | Qualquer outro caso | manter a configuração actual |
 
-**Controles distintos:** esforço de raciocínio, velocidade e aprovação são campos diferentes. Standard de velocidade não significa Low de raciocínio; Manual/Auto no Cowork são modos de autorização. Confirmar em silêncio os campos relevantes para a rota, conforme expostos pelo cliente [O1][C3].
+**Controles distintos:** esforço de raciocínio, velocidade e aprovação são campos diferentes. Standard de velocidade não significa Low de raciocínio; Manual/Auto no Cowork são modos de autorização. No Claude Pro, as novas tarefas do Cowork correm na cloud desde 2026-10-06 (já não existe «só no computador»), pelo que não servem para dados que exijam processamento local [C4]. Confirmar em silêncio os campos relevantes para a rota, conforme expostos pelo cliente [O1][C3].
 
 
 ## Regras
@@ -104,23 +104,25 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 | O1 | OpenAI — modelos, superfícies, esforço e retiradas | [OpenAI Docs — Models][O1] | 2026-12-04 |
 | O2 | OpenAI — Plus, utilização partilhada e velocidade | [OpenAI Docs — Pricing][O2] | 2026-12-04 |
 | O3 | OpenAI — adequação do modelo ao trabalho | [OpenAI Docs — Model selection][O3] | 2026-12-04 |
-| O4 | OpenAI — Work e acesso local/cloud | [OpenAI Docs — Get started with Work][O4] | 2026-10-05 |
-| G1 | Gemini — AI Pro, modelos, pensamento e limites | [Gemini Apps Help — Limits & upgrades][G1] | 2026-10-05 |
-| G2 | Gemini — instruções e fontes de Gems | [Gemini Apps Help — Tips for custom Gems][G2] | 2026-10-05 |
+| O4 | OpenAI — Work e acesso local/cloud | [OpenAI Docs — Get started with Work][O4] | 2026-12-04 |
+| G1 | Gemini — AI Pro, modelos, pensamento e limites | [Gemini Apps Help — Limits & upgrades][G1] | 2026-12-04 |
+| G2 | Gemini — instruções de Gems (em transição para skills) | [Gemini Apps Help — Tips for custom Gems][G2] | 2026-12-04 |
 | G3 | Gemini — Deep Research e modelos admitidos | [Gemini Apps Help — Use Deep Research][G3] | 2026-12-04 |
-| G4 | Gemini — fontes do Drive em Gems | [Gemini Apps Help — Use Gems][G4] | 2026-10-05 |
-| M1 | Microsoft — limites, créditos e benefício do titular | [Microsoft Support — AI credits and limits][M1] | 2026-10-05 |
-| M2 | Microsoft — aplicações incluídas no Familiar | [Microsoft Support — Copilot in Microsoft 365][M2] | 2026-10-05 |
+| G4 | Gemini — Gems e fontes (descontinuados em 2026-12-17) | [Gemini Apps Help — Use Gems][G4] | 2026-12-04 |
+| G5 | Gemini — transição de Gems para skills e datas | [Gemini Apps Help — About the transition from Gems to skills][G5] | 2026-12-04 |
+| G6 | Gemini — criar skills e anexar ficheiros de referência | [Gemini Apps Help — Create & manage skills][G6] | 2026-12-04 |
+| M1 | Microsoft — limites, créditos e benefício do titular | [Microsoft Support — AI credits and limits][M1] | 2026-12-04 |
+| M2 | Microsoft — aplicações incluídas no Familiar | [Microsoft Support — Copilot in Microsoft 365][M2] | 2026-12-04 |
 | M3 | Microsoft — modos de conversa | [Microsoft Support — Conversation modes][M3] | 2026-12-04 |
-| M4 | Microsoft — referência de 60 créditos/mês | [Microsoft Support — AI in Notepad, AI Credits][M4] | 2026-10-05 |
-| C1 | Claude — Pro, sessão e limite semanal | [Claude Help — What is the Pro plan?][C1] | 2026-10-05 |
+| M4 | Microsoft — referência de 60 créditos/mês | [Microsoft Support — AI in Notepad, AI Credits][M4] | 2026-12-04 |
+| C1 | Claude — Pro, sessão e limite semanal | [Claude Help — What is the Pro plan?][C1] | 2026-12-04 |
 | C2 | Claude — esforço e Thinking | [Claude Help — Model, effort and thinking][C2] | 2026-12-04 |
-| C3 | Claude — Cowork, acesso e permissões | [Claude Help — Get started with Cowork][C3] | 2026-10-05 |
-| C4 | Claude — mudança de 2026-10-06 | [Claude Help — Cowork on web, desktop and mobile][C4] | 2026-10-05 |
+| C3 | Claude — Cowork, acesso e permissões | [Claude Help — Get started with Cowork][C3] | 2026-12-04 |
+| C4 | Claude — mudança de 2026-10-06 | [Claude Help — Cowork on web, desktop and mobile][C4] | 2026-12-04 |
 | C5 | Claude — Fable e facturação por plano | [Claude Help — Fable models on your plan][C5] | 2026-12-04 |
-| C6 | Claude — Code incluído e autenticação API | [Claude Help — Code with Pro or Max][C6] | 2026-10-05 |
-| C7 | Claude — Sonnet 5.5 | [Anthropic — Introducing Sonnet 5.5][C7] | 2026-10-05 |
-| C8 | Claude — Opus 5.5 | [Anthropic — Introducing Opus 5.5][C8] | 2026-10-05 |
+| C6 | Claude — Code incluído e autenticação API | [Claude Help — Code with Pro or Max][C6] | 2026-12-04 |
+| C7 | Claude — Sonnet 5.5 | [Anthropic — Introducing Sonnet 5.5][C7] | 2026-12-04 |
+| C8 | Claude — Opus 5.5 | [Anthropic — Introducing Opus 5.5][C8] | 2026-12-04 |
 
 [O1]: https://learn.chatgpt.com/docs/models
 [O2]: https://learn.chatgpt.com/docs/pricing
@@ -130,6 +132,8 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 [G2]: https://support.google.com/gemini/answer/15235603?hl=en
 [G3]: https://support.google.com/gemini/answer/15719111?hl=en
 [G4]: https://support.google.com/gemini/answer/15146780?hl=en
+[G5]: https://support.google.com/gemini/answer/18560919?hl=en
+[G6]: https://support.google.com/gemini/answer/17094296?hl=en
 [M1]: https://support.microsoft.com/en-us/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions
 [M2]: https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-in-microsoft-365-personal-family-and-premium
 [M3]: https://support.microsoft.com/en-us/microsoft-copilot/conversation-modes-in-microsoft-copilot
