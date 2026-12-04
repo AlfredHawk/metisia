@@ -1,15 +1,15 @@
 ﻿# Tabela pública de encaminhamento
 
-**Actualizada em:** 2026-10-05
+**Actualizada em:** 2026-12-04
 **Rever até:** 2027-01-05
 
-**Edição pública:** separada do contexto pessoal em 2026-10-12. As fontes e os critérios conservam a revisão documental de 2026-10-05; esta separação não constitui nova auditoria dos modelos.
+**Edição pública:** separada do contexto pessoal em 2026-10-12. Revisão de 2026-12-04: releram-se as páginas oficiais da OpenAI (modelos, preços e escolha de modelo), do Claude (esforço e Fable), do Gemini (Deep Research) e do Microsoft Copilot (modos de conversa); as restantes fontes conservam a data da última revisão, indicada na lista de fontes.
 
 **Aplicação:** esta tabela contém critérios gerais. Usar apenas plataformas, planos e ferramentas permitidos nas instruções privadas da sessão e efectivamente disponíveis. A tabela pública não prova subscrições, acesso, saldo, modelo activo ou esforço activo. Sem um dado indispensável, pedir apenas esse dado.
 
 **Contexto privado:** subscrições, preferências pessoais, caminhos, equipamentos e histórico ficam nas instruções ou fontes privadas. Não publicar credenciais. O endereço desta tabela não concede permissões para executar acções.
 
-**Revisão antecipada:** confirmar as mudanças anunciadas para 2026-10-06 e 2026-10-14 nas fontes oficiais antes de depender delas. Rever quando mudar um plano, modelo, modo, limite, ferramenta ou superfície. Se o prazo tiver passado, não declarar o modelo validado.
+**Revisão antecipada:** confirmar nas fontes oficiais a substituição automática de GPT-5.6 Sol e Terra no Codex a partir de 2026-12-23 e a disponibilidade de GPT-6.2 no plano antes de depender deles. Rever quando mudar um plano, modelo, modo, limite, ferramenta ou superfície. Se o prazo tiver passado, não declarar o modelo validado.
 
 
 ## Validação do modelo — formato breve
@@ -18,7 +18,7 @@
 
 **Saída adequada:** `Validado o modelo`, sem configuração, fonte ou justificação visíveis.
 
-**Saída com mudança:** `Alterar modelo para <destino em português>`; logo depois, a prompt de continuação pronta a colar. Exemplo: `Alterar modelo para ChatGPT 6.1 Sol Elevado`. Indicar a superfície quando necessária. Parar antes de executar.
+**Saída com mudança:** `Alterar modelo para <destino em português>`; logo depois, a prompt de continuação pronta a colar. Exemplo: `Alterar modelo para ChatGPT 6.2 Sol Elevado`. Indicar a superfície quando necessária. Parar antes de executar.
 
 **Impedimento:** quando faltar uma fonte válida ou um campo indispensável, explicar o impedimento numa frase curta e pedir apenas o dado em falta. Nunca declarar validado o que não foi confirmado.
 
@@ -52,9 +52,11 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 
 **Critério de utilização:** estas rotas conservam as preferências por plataforma da tabela anterior e actualizam nomes, restrições e esforço para modelos novos. São escolhas de trabalho, não uma classificação independente da qualidade dos fornecedores. Resolver as condições de disponibilidade antes de comparar com a configuração activa.
 
-**Modelo Sol de trabalho:** preferir GPT-6.1 Sol quando disponível na conta e na superfície; usar GPT-6 Sol enquanto a implantação não o disponibilizar, ou GPT-5.6 Sol durante a transição, se for a opção disponível. Confirmar internamente o nome efectivo [O1].
+**Modelo Sol de trabalho:** preferir GPT-6.2 Sol quando disponível na conta e na superfície; usar GPT-6.1 Sol ou GPT-6 Sol se for a opção disponível. GPT-5.6 Sol e Terra foram retirados do selector do Codex em 2026-12-02 e passam a ser substituídos automaticamente a partir de 2026-12-23 (por GPT-6.2 Sol e GPT-6.1 Terra): não os escolher. Confirmar internamente o nome efectivo [O1].
 
-**Modelo Claude incluído:** usar Sonnet 5.5 em redacção corrente; Opus 5.5 para revisão exigente quando incluído e visível. Se não aparecerem, usar um modelo incluído na subscrição, com o nome efectivo confirmado internamente. Fable não é uma alternativa incluída no Pro [C5][C7][C8].
+**Modelo OpenAI para trabalho mais exigente:** GPT-6.2 Astra (ou GPT-6 Astra) só quando a dificuldade o justificar, a conta o disponibilizar e a quota o permitir: consome bastante mais utilização do que Sol (no Plus, estimativa de 6 a 50 mensagens locais por 5 horas contra 17 a 180 do GPT-6.2 Sol) [O1][O2][O3]. Sem esses requisitos, usar o Sol de trabalho em High ou Extra High.
+
+**Modelo Claude incluído:** usar Sonnet 5.5 em redacção corrente; Opus 5.5 para revisão exigente quando incluído e visível. Se não aparecerem, usar um modelo incluído na subscrição, com o nome efectivo confirmado internamente. Fable (5.2, 5.1 e 5) não está incluído no Pro: só funciona com créditos de utilização [C5][C7][C8].
 
 | Tipo de tarefa | Plataforma > superfície > modelo > esforço/modo |
 |---|---|
@@ -62,10 +64,10 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 | Pesquisa actual com fontes | Gemini > Gemini web > Pro disponível > Deep Research para pesquisa extensa, ou pesquisa web disponível para consulta breve; usar ChatGPT Work/Codex quando forem necessárias acções, ficheiros finais ou validação cruzada [G3] |
 | Análise densa, ou decisão entre três ou mais opções com riscos ou critérios | ChatGPT > Work/Codex > Sol de trabalho > High; Extra High apenas quando a dificuldade o justificar |
 | Redacção longa, tradução ou revisão editorial | Claude > Claude Chat/Project > Claude incluído adequado à exigência > Medium; High quando a revisão o exigir, com Thinking conforme modelo. Usar ChatGPT Work/Codex quando for necessário produzir e validar o ficheiro final |
-| Programação curta e bem delimitada | ChatGPT > Work/Codex > GPT-6 Luna, se disponível; caso contrário GPT-5.6 Terra disponível > Medium [O3] |
+| Programação curta e bem delimitada | ChatGPT > Work/Codex > GPT-6 Luna, se disponível; caso contrário GPT-6.1 Terra disponível > Medium [O3] |
 | Repositório ou pasta com várias etapas | manter a superfície onde o projecto já está; num projecto novo: ChatGPT > Work local/Codex > Sol de trabalho > High; usar Claude Cowork/Code quando o projecto já estiver nessa plataforma |
 | Muitos documentos ou contexto longo | Gemini > Gem com fontes > Pro disponível > Extended quando disponível; usar Claude Project quando o trabalho for sobretudo leitura, síntese e redacção |
-| Processamento repetitivo e de baixo custo | ChatGPT > Work local/Codex > GPT-6 Luna, se disponível; caso contrário GPT-5.6 Luna disponível > Light/Low; ajustar apenas se a validação exigir |
+| Processamento repetitivo e de baixo custo | ChatGPT > Work local/Codex > GPT-6 Luna, se disponível; caso contrário o modelo mais leve disponível > Low em tarefas pequenas e bem definidas; High como ponto de partida quando houver ambiguidade ou várias regras; ajustar apenas se a validação exigir [O1][O3] |
 | Criar ou editar Word | Microsoft Copilot > Word > selector disponível ou modelo não exposto > Chat/Draft/Rewrite conforme interface; usar ChatGPT Work/Codex quando forem necessários vários ficheiros, validação ou acabamento fora do Word |
 | Criar ou editar Excel | Microsoft Copilot > Excel > selector disponível ou modelo não exposto > análise disponível na aplicação; usar ChatGPT Work/Codex quando forem necessários scripts, tratamento em lote ou validação técnica |
 | Criar ou editar PowerPoint | Microsoft Copilot > PowerPoint > selector disponível ou modelo não exposto > criação/edição na aplicação; usar ChatGPT Work/Codex para investigação, estrutura ou produção multificheiro |
@@ -95,27 +97,27 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 
 ## Fontes verificadas
 
-**Verificação documental:** páginas oficiais abertas em 2026-10-05. Os planos e selectores de uma sessão têm de ser confirmados separadamente. O limite de revisão é uma regra interna; mudanças anunciadas exigem confirmação na data indicada.
+**Verificação documental:** páginas oficiais abertas em 2026-12-04. Os planos e selectores de uma sessão têm de ser confirmados separadamente. O limite de revisão é uma regra interna; mudanças anunciadas exigem confirmação na data indicada.
 
 | ID | Plataforma e assunto | Fonte oficial | Verificada em |
 |---|---|---|---|
-| O1 | OpenAI — modelos, superfícies, esforço e retiradas | [OpenAI Docs — Models][O1] | 2026-10-05 |
-| O2 | OpenAI — Plus, utilização partilhada e velocidade | [OpenAI Docs — Pricing][O2] | 2026-10-05 |
-| O3 | OpenAI — adequação do modelo ao trabalho | [OpenAI Docs — Model selection][O3] | 2026-10-05 |
+| O1 | OpenAI — modelos, superfícies, esforço e retiradas | [OpenAI Docs — Models][O1] | 2026-12-04 |
+| O2 | OpenAI — Plus, utilização partilhada e velocidade | [OpenAI Docs — Pricing][O2] | 2026-12-04 |
+| O3 | OpenAI — adequação do modelo ao trabalho | [OpenAI Docs — Model selection][O3] | 2026-12-04 |
 | O4 | OpenAI — Work e acesso local/cloud | [OpenAI Docs — Get started with Work][O4] | 2026-10-05 |
 | G1 | Gemini — AI Pro, modelos, pensamento e limites | [Gemini Apps Help — Limits & upgrades][G1] | 2026-10-05 |
 | G2 | Gemini — instruções e fontes de Gems | [Gemini Apps Help — Tips for custom Gems][G2] | 2026-10-05 |
-| G3 | Gemini — Deep Research e modelos admitidos | [Gemini Apps Help — Use Deep Research][G3] | 2026-10-05 |
+| G3 | Gemini — Deep Research e modelos admitidos | [Gemini Apps Help — Use Deep Research][G3] | 2026-12-04 |
 | G4 | Gemini — fontes do Drive em Gems | [Gemini Apps Help — Use Gems][G4] | 2026-10-05 |
 | M1 | Microsoft — limites, créditos e benefício do titular | [Microsoft Support — AI credits and limits][M1] | 2026-10-05 |
 | M2 | Microsoft — aplicações incluídas no Familiar | [Microsoft Support — Copilot in Microsoft 365][M2] | 2026-10-05 |
-| M3 | Microsoft — modos de conversa | [Microsoft Support — Conversation modes][M3] | 2026-10-05 |
+| M3 | Microsoft — modos de conversa | [Microsoft Support — Conversation modes][M3] | 2026-12-04 |
 | M4 | Microsoft — referência de 60 créditos/mês | [Microsoft Support — AI in Notepad, AI Credits][M4] | 2026-10-05 |
 | C1 | Claude — Pro, sessão e limite semanal | [Claude Help — What is the Pro plan?][C1] | 2026-10-05 |
-| C2 | Claude — esforço e Thinking | [Claude Help — Model, effort and thinking][C2] | 2026-10-05 |
+| C2 | Claude — esforço e Thinking | [Claude Help — Model, effort and thinking][C2] | 2026-12-04 |
 | C3 | Claude — Cowork, acesso e permissões | [Claude Help — Get started with Cowork][C3] | 2026-10-05 |
 | C4 | Claude — mudança de 2026-10-06 | [Claude Help — Cowork on web, desktop and mobile][C4] | 2026-10-05 |
-| C5 | Claude — Fable e facturação por plano | [Claude Help — Fable models on your plan][C5] | 2026-10-05 |
+| C5 | Claude — Fable e facturação por plano | [Claude Help — Fable models on your plan][C5] | 2026-12-04 |
 | C6 | Claude — Code incluído e autenticação API | [Claude Help — Code with Pro or Max][C6] | 2026-10-05 |
 | C7 | Claude — Sonnet 5.5 | [Anthropic — Introducing Sonnet 5.5][C7] | 2026-10-05 |
 | C8 | Claude — Opus 5.5 | [Anthropic — Introducing Opus 5.5][C8] | 2026-10-05 |
