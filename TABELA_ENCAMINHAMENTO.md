@@ -1,9 +1,9 @@
 ﻿# Tabela pública de encaminhamento
 
-**Actualizada em:** 2026-12-04
-**Rever até:** 2027-03-04
+**Actualizada em:** 2026-12-16
+**Rever até:** 2027-03-16
 
-**Edição pública:** separada do contexto pessoal em 2026-10-12. Revisão completa de 2026-12-04: releram-se todas as páginas oficiais da lista de fontes.
+**Edição pública:** separada do contexto pessoal em 2026-10-12. Revisão completa de 2026-12-16: releram-se todas as páginas oficiais da lista de fontes.
 
 **Aplicação:** esta tabela contém critérios gerais. Usar apenas plataformas, planos e ferramentas permitidos nas instruções privadas da sessão e efectivamente disponíveis. A tabela pública não prova subscrições, acesso, saldo, modelo activo ou esforço activo. Sem um dado indispensável, pedir apenas esse dado.
 
@@ -54,7 +54,7 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 
 **Modelo Sol de trabalho:** preferir GPT-6.2 Sol quando disponível na conta e na superfície; usar GPT-6.1 Sol ou GPT-6 Sol se for a opção disponível. GPT-5.6 Sol e Terra foram retirados do selector do Codex em 2026-12-02 e passam a ser substituídos automaticamente a partir de 2026-12-23 (por GPT-6.2 Sol e GPT-6.1 Terra): não os escolher. Confirmar internamente o nome efectivo [O1].
 
-**Modelo OpenAI para trabalho mais exigente:** GPT-6.2 Astra (ou GPT-6 Astra) só quando a dificuldade o justificar, a conta o disponibilizar e a quota o permitir: consome bastante mais utilização do que Sol (no Plus, estimativa de 6 a 50 mensagens locais por 5 horas contra 17 a 180 do GPT-6.2 Sol) [O1][O2][O3]. Sem esses requisitos, usar o Sol de trabalho em High ou Extra High.
+**Modelo OpenAI para trabalho mais exigente:** GPT-6.3 Astra (ou, se não estiver disponível, GPT-6.2 Astra ou GPT-6 Astra) só quando a dificuldade o justificar, a conta o disponibilizar e a quota o permitir. No Plus, Astra só admite esforço Low (Light) e Medium; estimativa de mensagens locais por 5 horas: GPT-6.3 Astra 18 a 150, GPT-6.2 Astra 6 a 50, GPT-6.2 Sol 17 a 180 [O1][O2][O3]. Sem esses requisitos, usar o Sol de trabalho em High ou Extra High.
 
 **Modelo Claude incluído:** usar Sonnet 5.5 em redacção corrente; Opus 5.5 para revisão exigente quando incluído e visível. Se não aparecerem, usar um modelo incluído na subscrição, com o nome efectivo confirmado internamente. Fable (5.2, 5.1 e 5) não está incluído no Pro: só funciona com créditos de utilização [C5][C7][C8].
 
@@ -97,32 +97,32 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 
 ## Fontes verificadas
 
-**Verificação documental:** páginas oficiais abertas em 2026-12-04. Os planos e selectores de uma sessão têm de ser confirmados separadamente. O limite de revisão é uma regra interna; mudanças anunciadas exigem confirmação na data indicada.
+**Verificação documental:** páginas oficiais abertas em 2026-12-16. Os planos e selectores de uma sessão têm de ser confirmados separadamente. O limite de revisão é uma regra interna; mudanças anunciadas exigem confirmação na data indicada.
 
 | ID | Plataforma e assunto | Fonte oficial | Verificada em |
 |---|---|---|---|
-| O1 | OpenAI — modelos, superfícies, esforço e retiradas | [OpenAI Docs — Models][O1] | 2026-12-04 |
-| O2 | OpenAI — Plus, utilização partilhada e velocidade | [OpenAI Docs — Pricing][O2] | 2026-12-04 |
-| O3 | OpenAI — adequação do modelo ao trabalho | [OpenAI Docs — Model selection][O3] | 2026-12-04 |
-| O4 | OpenAI — Work e acesso local/cloud | [OpenAI Docs — Get started with Work][O4] | 2026-12-04 |
-| G1 | Gemini — AI Pro, modelos, pensamento e limites | [Gemini Apps Help — Limits & upgrades][G1] | 2026-12-04 |
-| G2 | Gemini — instruções de Gems (em transição para skills) | [Gemini Apps Help — Tips for custom Gems][G2] | 2026-12-04 |
-| G3 | Gemini — Deep Research e modelos admitidos | [Gemini Apps Help — Use Deep Research][G3] | 2026-12-04 |
-| G4 | Gemini — Gems e fontes (descontinuados em 2026-12-17) | [Gemini Apps Help — Use Gems][G4] | 2026-12-04 |
-| G5 | Gemini — transição de Gems para skills e datas | [Gemini Apps Help — About the transition from Gems to skills][G5] | 2026-12-04 |
-| G6 | Gemini — criar skills e anexar ficheiros de referência | [Gemini Apps Help — Create & manage skills][G6] | 2026-12-04 |
-| M1 | Microsoft — limites, créditos e benefício do titular | [Microsoft Support — AI credits and limits][M1] | 2026-12-04 |
-| M2 | Microsoft — aplicações incluídas no Familiar | [Microsoft Support — Copilot in Microsoft 365][M2] | 2026-12-04 |
-| M3 | Microsoft — modos de conversa | [Microsoft Support — Conversation modes][M3] | 2026-12-04 |
-| M4 | Microsoft — referência de 60 créditos/mês | [Microsoft Support — AI in Notepad, AI Credits][M4] | 2026-12-04 |
-| C1 | Claude — Pro, sessão e limite semanal | [Claude Help — What is the Pro plan?][C1] | 2026-12-04 |
-| C2 | Claude — esforço e Thinking | [Claude Help — Model, effort and thinking][C2] | 2026-12-04 |
-| C3 | Claude — Cowork, acesso e permissões | [Claude Help — Get started with Cowork][C3] | 2026-12-04 |
-| C4 | Claude — mudança de 2026-10-06 | [Claude Help — Cowork on web, desktop and mobile][C4] | 2026-12-04 |
-| C5 | Claude — Fable e facturação por plano | [Claude Help — Fable models on your plan][C5] | 2026-12-04 |
-| C6 | Claude — Code incluído e autenticação API | [Claude Help — Code with Pro or Max][C6] | 2026-12-04 |
-| C7 | Claude — Sonnet 5.5 | [Anthropic — Introducing Sonnet 5.5][C7] | 2026-12-04 |
-| C8 | Claude — Opus 5.5 | [Anthropic — Introducing Opus 5.5][C8] | 2026-12-04 |
+| O1 | OpenAI — modelos, superfícies, esforço e retiradas | [OpenAI Docs — Models][O1] | 2026-12-16 |
+| O2 | OpenAI — Plus, utilização partilhada e velocidade | [OpenAI Docs — Pricing][O2] | 2026-12-16 |
+| O3 | OpenAI — adequação do modelo ao trabalho | [OpenAI Docs — Model selection][O3] | 2026-12-16 |
+| O4 | OpenAI — Work e acesso local/cloud | [OpenAI Docs — Get started with Work][O4] | 2026-12-16 |
+| G1 | Gemini — AI Pro, modelos, pensamento e limites | [Gemini Apps Help — Limits & upgrades][G1] | 2026-12-16 |
+| G2 | Gemini — instruções de Gems (em transição para skills) | [Gemini Apps Help — Tips for custom Gems][G2] | 2026-12-16 |
+| G3 | Gemini — Deep Research e modelos admitidos | [Gemini Apps Help — Use Deep Research][G3] | 2026-12-16 |
+| G4 | Gemini — Gems e fontes (descontinuados em 2026-12-17) | [Gemini Apps Help — Use Gems][G4] | 2026-12-16 |
+| G5 | Gemini — transição de Gems para skills e datas | [Gemini Apps Help — About the transition from Gems to skills][G5] | 2026-12-16 |
+| G6 | Gemini — criar skills e anexar ficheiros de referência | [Gemini Apps Help — Create & manage skills][G6] | 2026-12-16 |
+| M1 | Microsoft — limites, créditos e benefício do titular | [Microsoft Support — AI credits and limits][M1] | 2026-12-16 |
+| M2 | Microsoft — aplicações incluídas no Familiar | [Microsoft Support — Copilot in Microsoft 365][M2] | 2026-12-16 |
+| M3 | Microsoft — modos de conversa | [Microsoft Support — Conversation modes][M3] | 2026-12-16 |
+| M4 | Microsoft — referência de 60 créditos/mês | [Microsoft Support — AI in Notepad, AI Credits][M4] | 2026-12-16 |
+| C1 | Claude — Pro, sessão e limite semanal | [Claude Help — What is the Pro plan?][C1] | 2026-12-16 |
+| C2 | Claude — esforço e Thinking | [Claude Help — Model, effort and thinking][C2] | 2026-12-16 |
+| C3 | Claude — Cowork, acesso e permissões | [Claude Help — Get started with Cowork][C3] | 2026-12-16 |
+| C4 | Claude — mudança de 2026-10-06 | [Claude Help — Cowork on web, desktop and mobile][C4] | 2026-12-16 |
+| C5 | Claude — Fable e facturação por plano | [Claude Help — Fable models on your plan][C5] | 2026-12-16 |
+| C6 | Claude — Code incluído e autenticação API | [Claude Help — Code with Pro or Max][C6] | 2026-12-16 |
+| C7 | Claude — Sonnet 5.5 | [Anthropic — Introducing Sonnet 5.5][C7] | 2026-12-16 |
+| C8 | Claude — Opus 5.5 | [Anthropic — Introducing Opus 5.5][C8] | 2026-12-16 |
 
 [O1]: https://learn.chatgpt.com/docs/models
 [O2]: https://learn.chatgpt.com/docs/pricing
