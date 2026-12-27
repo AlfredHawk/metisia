@@ -1,7 +1,7 @@
 ﻿# Tabela pública de encaminhamento
 
 **Actualizada em:** 2026-12-27
-**Rever até:** 2027-03-16
+**Rever até:** 2027-03-27
 
 **Edição pública:** separada do contexto pessoal em 2026-10-12. Revisão completa de 2026-12-16: releram-se todas as páginas oficiais da lista de fontes.
 
@@ -56,7 +56,7 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 
 **Modelo OpenAI para trabalho mais exigente:** GPT-6.3 Astra (ou, se não estiver disponível, GPT-6.2 Astra ou GPT-6 Astra) só quando a dificuldade o justificar, a conta o disponibilizar e a quota o permitir. No Plus, Astra só admite esforço Low (Light) e Medium; estimativa de mensagens locais por 5 horas: GPT-6.3 Astra 18 a 150, GPT-6.2 Astra 6 a 50, GPT-6.2 Sol 17 a 180 [O1][O2][O3]. Sem esses requisitos, usar o Sol de trabalho em High ou Extra High.
 
-**Modelo Claude incluído:** usar Sonnet 5.5 em redacção corrente; Opus 5.5 para revisão exigente quando incluído e visível. Se não aparecerem, usar um modelo incluído na subscrição, com o nome efectivo confirmado internamente. Fable (5.2, 5.1 e 5) não está incluído no Pro: só funciona com créditos de utilização [C5][C7][C8].
+**Modelo Claude incluído:** usar Sonnet 5.6 em redacção corrente; Opus 5.6 para revisão exigente quando incluído e visível. Se não aparecerem, usar Sonnet 5.5 ou Opus 5.5, que continuam disponíveis; na falta destes, usar um modelo incluído na subscrição, com o nome efectivo confirmado internamente. Fable (5.2, 5.1 e 5) não está incluído no Pro: só funciona com créditos de utilização [C5][C7][C8][C9].
 
 | Tipo de tarefa | Plataforma > superfície > modelo > esforço/modo |
 |---|---|
@@ -95,26 +95,9 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 - Não encaminhar dados que exijam processamento offline para qualquer serviço cloud.
 
 
-## Regras comuns a todas as plataformas
-
-### Scripts Python
-
-**Antes de avançar**, cada script Python criado deve listar, por ordem, as acções previstas, os ficheiros de entrada, os destinos, as alterações e o local do relatório. Mostrar a opção `--dry-run` quando houver alterações a ficheiros. Perguntar «Avançar? [s/N]» e aguardar uma resposta afirmativa explícita («s» ou «sim»). Uma resposta vazia, negativa ou inválida cancela a operação. Em execução automática, exigir autorização prévia e explícita para o plano apresentado. Sem essa autorização, parar.
-
-**No fim**, mostrar um resumo com o estado final, o que foi executado, as quantidades, os itens ignorados, os erros e o caminho do relatório. Identificar claramente as simulações, os cancelamentos e as execuções parciais.
-
-**Registo da execução.** Em cada execução no Windows, guardar um ficheiro Markdown (.md) em UTF-8 na pasta Transferências (Downloads) definida pelo sistema para o utilizador, mesmo que tenha sido redireccionada. Usar o nome do script, a data e a hora, sem substituir registos anteriores. Incluir, por ordem, o plano, a decisão, toda a saída normal e de erro, os resultados, os avisos, os erros e o resumo, mesmo em caso de falha ou cancelamento. Ocultar credenciais e dados sensíveis. Se a gravação falhar, indicar o motivo e mostrar o registo no ecrã para permitir a sua recuperação.
-
-### Apresentação das respostas e dos materiais
-
-**Leitura rápida e detalhada.** Em todas as plataformas, criar uma apresentação intuitiva e apelativa para diferentes preferências de comunicação, tendo em conta a PNL e o DISC. Começar pelo resultado e pela acção principal. Mostrar a utilidade com um exemplo concreto, numerar os passos pela ordem de execução e deixar os critérios, dados e fontes disponíveis para confirmação. Ajustar o detalhe à tarefa e às preferências expressas, sem atribuir um perfil à pessoa.
-
-**Clareza visual.** Usar títulos informativos, texto curto, espaço entre blocos e contraste legível. Quando ajudar, combinar uma imagem ou esquema com uma explicação em linguagem corrente e uma acção que a pessoa possa experimentar. Identificar por palavras o que cada cor ou símbolo significa. Respeitar os formatos breves obrigatórios, incluindo a linha de validação do modelo.
-
-
 ## Fontes verificadas
 
-**Verificação documental:** páginas oficiais abertas em 2026-12-16. Os planos e selectores de uma sessão têm de ser confirmados separadamente. O limite de revisão é uma regra interna; mudanças anunciadas exigem confirmação na data indicada.
+**Verificação documental:** páginas oficiais abertas em 2026-12-16; em 2026-12-27 foram relidas apenas as fontes Claude (C1 a C9), ficando por reconfirmar as da OpenAI, Gemini e Microsoft. Os planos e selectores de uma sessão têm de ser confirmados separadamente. O limite de revisão é uma regra interna; mudanças anunciadas exigem confirmação na data indicada.
 
 | ID | Plataforma e assunto | Fonte oficial | Verificada em |
 |---|---|---|---|
@@ -132,14 +115,15 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 | M2 | Microsoft — aplicações incluídas no Familiar | [Microsoft Support — Copilot in Microsoft 365][M2] | 2026-12-16 |
 | M3 | Microsoft — modos de conversa | [Microsoft Support — Conversation modes][M3] | 2026-12-16 |
 | M4 | Microsoft — referência de 60 créditos/mês | [Microsoft Support — AI in Notepad, AI Credits][M4] | 2026-12-16 |
-| C1 | Claude — Pro, sessão e limite semanal | [Claude Help — What is the Pro plan?][C1] | 2026-12-16 |
-| C2 | Claude — esforço e Thinking | [Claude Help — Model, effort and thinking][C2] | 2026-12-16 |
-| C3 | Claude — Cowork, acesso e permissões | [Claude Help — Get started with Cowork][C3] | 2026-12-16 |
-| C4 | Claude — mudança de 2026-10-06 | [Claude Help — Cowork on web, desktop and mobile][C4] | 2026-12-16 |
-| C5 | Claude — Fable e facturação por plano | [Claude Help — Fable models on your plan][C5] | 2026-12-16 |
-| C6 | Claude — Code incluído e autenticação API | [Claude Help — Code with Pro or Max][C6] | 2026-12-16 |
-| C7 | Claude — Sonnet 5.5 | [Anthropic — Introducing Sonnet 5.5][C7] | 2026-12-16 |
-| C8 | Claude — Opus 5.5 | [Anthropic — Introducing Opus 5.5][C8] | 2026-12-16 |
+| C1 | Claude — Pro, sessão e limite semanal | [Claude Help — What is the Pro plan?][C1] | 2026-12-27 |
+| C2 | Claude — esforço e Thinking | [Claude Help — Model, effort and thinking][C2] | 2026-12-27 |
+| C3 | Claude — Cowork, acesso e permissões | [Claude Help — Get started with Cowork][C3] | 2026-12-27 |
+| C4 | Claude — mudança de 2026-10-06 | [Claude Help — Cowork on web, desktop and mobile][C4] | 2026-12-27 |
+| C5 | Claude — Fable e facturação por plano | [Claude Help — Fable models on your plan][C5] | 2026-12-27 |
+| C6 | Claude — Code incluído e autenticação API | [Claude Help — Code with Pro or Max][C6] | 2026-12-27 |
+| C7 | Claude — Sonnet 5.5 | [Anthropic — Introducing Sonnet 5.5][C7] | 2026-12-27 |
+| C8 | Claude — Opus 5.5 | [Anthropic — Introducing Opus 5.5][C8] | 2026-12-27 |
+| C9 | Claude — Opus 5.6 e Sonnet 5.6 | [Anthropic — Introducing Opus 5.6 and Sonnet 5.6][C9] | 2026-12-27 |
 
 [O1]: https://learn.chatgpt.com/docs/models
 [O2]: https://learn.chatgpt.com/docs/pricing
@@ -163,3 +147,4 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 [C6]: https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-or-max-plan
 [C7]: https://www.anthropic.com/claude-sonnet-5-5
 [C8]: https://www.anthropic.com/claude-opus-5-5
+[C9]: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
