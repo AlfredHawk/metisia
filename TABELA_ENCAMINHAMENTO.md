@@ -1,7 +1,7 @@
 ﻿# Tabela pública de encaminhamento
 
 **Actualizada em:** 2026-12-27
-**Rever até:** 2027-03-27
+**Rever até:** 2027-03-16
 
 **Edição pública:** separada do contexto pessoal em 2026-10-12. Revisão completa de 2026-12-16: releram-se todas as páginas oficiais da lista de fontes.
 
@@ -93,6 +93,23 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 - Se o modelo ou modo indicado não aparecer na superfície escolhida, indicar brevemente que a configuração indicada não está disponível nesta superfície
 - Não activar créditos API, créditos de utilização ou outra utilização paga adicional no Claude, Gemini, ChatGPT ou Microsoft Copilot sem autorização expressa. Não seleccionar Fable no Claude Pro sem essa autorização.
 - Não encaminhar dados que exijam processamento offline para qualquer serviço cloud.
+
+
+## Regras comuns a todas as plataformas
+
+### Scripts Python
+
+**Antes de avançar**, cada script Python criado deve listar, por ordem, as acções previstas, os ficheiros de entrada, os destinos, as alterações e o local do relatório. Mostrar a opção `--dry-run` quando houver alterações a ficheiros. Perguntar «Avançar? [s/N]» e aguardar uma resposta afirmativa explícita («s» ou «sim»). Uma resposta vazia, negativa ou inválida cancela a operação. Em execução automática, exigir autorização prévia e explícita para o plano apresentado. Sem essa autorização, parar.
+
+**No fim**, mostrar um resumo com o estado final, o que foi executado, as quantidades, os itens ignorados, os erros e o caminho do relatório. Identificar claramente as simulações, os cancelamentos e as execuções parciais.
+
+**Registo da execução.** Em cada execução no Windows, guardar um ficheiro Markdown (.md) em UTF-8 na pasta Transferências (Downloads) definida pelo sistema para o utilizador, mesmo que tenha sido redireccionada. Usar o nome do script, a data e a hora, sem substituir registos anteriores. Incluir, por ordem, o plano, a decisão, toda a saída normal e de erro, os resultados, os avisos, os erros e o resumo, mesmo em caso de falha ou cancelamento. Ocultar credenciais e dados sensíveis. Se a gravação falhar, indicar o motivo e mostrar o registo no ecrã para permitir a sua recuperação.
+
+### Apresentação das respostas e dos materiais
+
+**Leitura rápida e detalhada.** Em todas as plataformas, criar uma apresentação intuitiva e apelativa para diferentes preferências de comunicação, tendo em conta a PNL e o DISC. Começar pelo resultado e pela acção principal. Mostrar a utilidade com um exemplo concreto, numerar os passos pela ordem de execução e deixar os critérios, dados e fontes disponíveis para confirmação. Ajustar o detalhe à tarefa e às preferências expressas, sem atribuir um perfil à pessoa.
+
+**Clareza visual.** Usar títulos informativos, texto curto, espaço entre blocos e contraste legível. Quando ajudar, combinar uma imagem ou esquema com uma explicação em linguagem corrente e uma acção que a pessoa possa experimentar. Identificar por palavras o que cada cor ou símbolo significa. Respeitar os formatos breves obrigatórios, incluindo a linha de validação do modelo.
 
 
 ## Fontes verificadas
