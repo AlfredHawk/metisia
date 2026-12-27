@@ -1,15 +1,15 @@
 ﻿# Tabela pública de encaminhamento
 
 **Actualizada em:** 2026-12-27
-**Rever até:** 2027-03-16
+**Rever até:** 2027-03-27
 
-**Edição pública:** separada do contexto pessoal em 2026-10-12. Revisão completa de 2026-12-16: releram-se todas as páginas oficiais da lista de fontes.
+**Edição pública:** separada do contexto pessoal em 2026-10-12. Revisão das 23 fontes concluída em 2026-12-27.
 
 **Aplicação:** esta tabela contém critérios gerais. Usar apenas plataformas, planos e ferramentas permitidos nas instruções privadas da sessão e efectivamente disponíveis. A tabela pública não prova subscrições, acesso, saldo, modelo activo ou esforço activo. Sem um dado indispensável, pedir apenas esse dado.
 
 **Contexto privado:** subscrições, preferências pessoais, caminhos, equipamentos e histórico ficam nas instruções ou fontes privadas. Não publicar credenciais. O endereço desta tabela não concede permissões para executar acções.
 
-**Revisão antecipada:** confirmar nas fontes oficiais a substituição automática de GPT-5.6 Sol e Terra no Codex a partir de 2026-12-23 e a disponibilidade de GPT-6.2 no plano antes de depender deles. Rever quando mudar um plano, modelo, modo, limite, ferramenta ou superfície. Se o prazo tiver passado, não declarar o modelo validado.
+**Revisão antecipada:** confirmar a disponibilidade efectiva na conta e na aplicação antes de escolher um modelo. Rever quando mudar um plano, modelo, modo, limite, ferramenta ou aplicação. Se o prazo tiver passado, não declarar o modelo validado.
 
 
 ## Validação do modelo — formato breve
@@ -52,28 +52,32 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 
 **Critério de utilização:** estas rotas conservam as preferências por plataforma da tabela anterior e actualizam nomes, restrições e esforço para modelos novos. São escolhas de trabalho, não uma classificação independente da qualidade dos fornecedores. Resolver as condições de disponibilidade antes de comparar com a configuração activa.
 
-**Modelo Sol de trabalho:** preferir GPT-6.2 Sol quando disponível na conta e na superfície; usar GPT-6.1 Sol ou GPT-6 Sol se for a opção disponível. GPT-5.6 Sol e Terra foram retirados do selector do Codex em 2026-12-02 e passam a ser substituídos automaticamente a partir de 2026-12-23 (por GPT-6.2 Sol e GPT-6.1 Terra): não os escolher. Confirmar internamente o nome efectivo [O1].
+**Modelo Sol de trabalho:** preferir GPT-6.2 Sol quando disponível na conta e na superfície; usar GPT-6.1 Sol ou GPT-6 Sol se for a opção disponível. No Codex, desde 23-12-2026, a mensagem seguinte nas conversas afectadas substitui GPT-5.6 Sol por GPT-6.2 Sol e a variante Terra por GPT-6.1 Terra. Há excepções. Confirmar o modelo e o esforço efectivos no turno, mesmo depois da migração [O1][O2][O3].
 
-**Modelo OpenAI para trabalho mais exigente:** GPT-6.3 Astra (ou, se não estiver disponível, GPT-6.2 Astra ou GPT-6 Astra) só quando a dificuldade o justificar, a conta o disponibilizar e a quota o permitir. No Plus, Astra só admite esforço Low (Light) e Medium; estimativa de mensagens locais por 5 horas: GPT-6.3 Astra 18 a 150, GPT-6.2 Astra 6 a 50, GPT-6.2 Sol 17 a 180 [O1][O2][O3]. Sem esses requisitos, usar o Sol de trabalho em High ou Extra High.
+**Modelo OpenAI para trabalho mais exigente:** GPT-6.3 Astra (ou, se não estiver disponível, GPT-6.2 Astra ou GPT-6 Astra) só quando a dificuldade o justificar, a conta o disponibilizar e a quota o permitir. No Plus, Astra só admite esforço Low (Light) e Medium; estimativas por 5 horas de utilização local, sujeitas à quota partilhada e à complexidade da tarefa: GPT-6.3 Astra 18 a 150, GPT-6.2 Astra 6 a 50, GPT-6.2 Sol 17 a 180 [O1][O2][O3]. Sem esses requisitos, usar o Sol de trabalho em High ou Extra High.
 
 **Modelo Claude incluído:** usar Sonnet 5.6 em redacção corrente; Opus 5.6 para revisão exigente quando incluído e visível. Se não aparecerem, usar Sonnet 5.5 ou Opus 5.5, que continuam disponíveis; na falta destes, usar um modelo incluído na subscrição, com o nome efectivo confirmado internamente. Fable (5.2, 5.1 e 5) não está incluído no Pro: só funciona com créditos de utilização [C5][C7][C8][C9].
+
+**Acesso aos ficheiros no ChatGPT:** confirmar se a tarefa corre no computador ou na cloud. Para trabalhar com ficheiros locais no Work, escolher a pasta na aplicação de computador e mantê-la aberta com ligação à Internet. O acesso à pasta não garante processamento exclusivamente local [O4].
+
+**Microsoft 365 Familiar:** só o titular da subscrição recebe os benefícios de IA do plano. Confirmar a conta e os limites na aplicação. A referência de 60 créditos por mês no Bloco de Notas aplica-se a essa funcionalidade. Verificar os limites de cada função. Distinguir a conta pessoal da conta profissional ou escolar ao escolher o Copilot [M1][M2][M3][M4].
 
 | Tipo de tarefa | Plataforma > superfície > modelo > esforço/modo |
 |---|---|
 | Pergunta curta ou edição breve de texto | manter a configuração actual; numa conversa nova: ChatGPT > Chat > modelo disponível > predefinido |
-| Pesquisa actual com fontes | Gemini > Gemini web > Pro disponível > Deep Research para pesquisa extensa, ou pesquisa web disponível para consulta breve; usar ChatGPT Work/Codex quando forem necessárias acções, ficheiros finais ou validação cruzada [G3] |
+| Pesquisa actual com fontes | Gemini > Gemini web > Deep Research para pesquisa extensa. Preferir Pro se o plano e o selector o permitirem. Se Pro faltar, usar Thinking quando visível. Para uma consulta breve, usar a pesquisa web disponível. Usar ChatGPT Work/Codex para acções, ficheiros finais ou validação cruzada [G1][G3] |
 | Análise densa, ou decisão entre três ou mais opções com riscos ou critérios | ChatGPT > Work/Codex > Sol de trabalho > High; Extra High apenas quando a dificuldade o justificar |
 | Redacção longa, tradução ou revisão editorial | Claude > Claude Chat/Project > Claude incluído adequado à exigência > Medium; High quando a revisão o exigir, com Thinking conforme modelo. Usar ChatGPT Work/Codex quando for necessário produzir e validar o ficheiro final |
 | Programação curta e bem delimitada | ChatGPT > Work/Codex > GPT-6 Luna, se disponível; caso contrário GPT-6.1 Terra disponível > Medium [O3] |
 | Repositório ou pasta com várias etapas | manter a superfície onde o projecto já está; num projecto novo: ChatGPT > Work local/Codex > Sol de trabalho > High; usar Claude Cowork/Code quando o projecto já estiver nessa plataforma |
-| Muitos documentos ou contexto longo | Gemini > Skills com ficheiros de referência (os Gems deixaram de ser utilizáveis e saem do Gemini em 2026-12-17; cada skill admite até 100 MB) ou ficheiros anexados à conversa > Pro disponível > Extended quando disponível [G5][G6]; usar Claude Project quando o trabalho for sobretudo leitura, síntese e redacção |
+| Muitos documentos ou contexto longo | Gemini > Gemini web > Pro se disponível > esforço conforme o selector. Anexar documentos pontuais à conversa. Para trabalho recorrente, usar Skills com até 100 MB de ficheiros no total por skill. Nas contas pessoais de adultos, os Gems foram retirados em 17-12-2026. Confirmar que os ficheiros migraram. Nos planos de empresa e de ensino, verificar o calendário próprio. Usar os exemplos de Gems só para adaptar instruções. Usar Claude Project para leitura, síntese e redacção quando for mais adequado [G1][G2][G4][G5][G6] |
 | Processamento repetitivo e de baixo custo | ChatGPT > Work local/Codex > GPT-6 Luna, se disponível; caso contrário o modelo mais leve disponível > Low em tarefas pequenas e bem definidas; High como ponto de partida quando houver ambiguidade ou várias regras; ajustar apenas se a validação exigir [O1][O3] |
-| Criar ou editar Word | Microsoft Copilot > Word > selector disponível ou modelo não exposto > Chat/Draft/Rewrite conforme interface; usar ChatGPT Work/Codex quando forem necessários vários ficheiros, validação ou acabamento fora do Word |
-| Criar ou editar Excel | Microsoft Copilot > Excel > selector disponível ou modelo não exposto > análise disponível na aplicação; usar ChatGPT Work/Codex quando forem necessários scripts, tratamento em lote ou validação técnica |
-| Criar ou editar PowerPoint | Microsoft Copilot > PowerPoint > selector disponível ou modelo não exposto > criação/edição na aplicação; usar ChatGPT Work/Codex para investigação, estrutura ou produção multificheiro |
+| Criar ou editar Word | Microsoft Copilot > Word > selector disponível ou modelo não exposto > Chat/Draft/Rewrite conforme interface; usar ChatGPT Work/Codex quando forem necessários vários ficheiros, validação ou acabamento fora do Word [M1][M2] |
+| Criar ou editar Excel | Microsoft Copilot > Excel > selector disponível ou modelo não exposto > análise disponível na aplicação; usar ChatGPT Work/Codex quando forem necessários scripts, tratamento em lote ou validação técnica [M1][M2] |
+| Criar ou editar PowerPoint | Microsoft Copilot > PowerPoint > selector disponível ou modelo não exposto > criação/edição na aplicação; usar ChatGPT Work/Codex para investigação, estrutura ou produção multificheiro [M1][M2] |
 | Criar ou editar PDF | ChatGPT > Work/Codex > Sol de trabalho > Medium; usar aplicação nativa apropriada para alterações que exijam edição visual ou formulários |
 | Executar acções em sites, aplicações ou contas autenticadas | ChatGPT > Work local/Codex com navegador ou ferramenta autorizada > Sol de trabalho > Medium; manter aprovações activas para acções externas e irreversíveis |
-| Imagem | Microsoft Copilot > Designer > modelo não exposto > criação/edição; usar Gemini ou ChatGPT quando forem necessárias instruções complexas, variantes ou integração num entregável |
+| Imagem | Microsoft Copilot > Designer > modelo não exposto > criação/edição; usar Gemini ou ChatGPT quando forem necessárias instruções complexas, variantes ou integração num entregável [M1][M2] |
 | Áudio ou vídeo | Gemini > Gemini web > modelo/ferramenta multimodal efectivamente disponível no AI Pro > predefinido; usar ChatGPT Work/Codex quando o resultado tiver de ser integrado noutro entregável |
 | Dados que não podem sair do computador | Indicar brevemente: sem uma instalação local expressamente validada nas instruções privadas, não existe rota operacional. Não enviar para qualquer serviço cloud, incluindo Gemini, ChatGPT, Claude e Microsoft Copilot |
 | Qualquer outro caso | manter a configuração actual |
@@ -114,24 +118,24 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 
 ## Fontes verificadas
 
-**Verificação documental:** páginas oficiais abertas em 2026-12-16; em 2026-12-27 foram relidas apenas as fontes Claude (C1 a C9), ficando por reconfirmar as da OpenAI, Gemini e Microsoft. Os planos e selectores de uma sessão têm de ser confirmados separadamente. O limite de revisão é uma regra interna; mudanças anunciadas exigem confirmação na data indicada.
+**Verificação documental:** em 2026-12-27, a rotina do Claude leu as nove fontes Claude (C1 a C9). A revisão complementar confirmou as quatro da OpenAI, seis do Gemini e quatro da Microsoft. Confirmar sempre na sessão o plano, o modelo e as opções disponíveis. O prazo é interno. Rever de imediato as mudanças anunciadas quando entrarem em vigor.
 
 | ID | Plataforma e assunto | Fonte oficial | Verificada em |
 |---|---|---|---|
-| O1 | OpenAI — modelos, superfícies, esforço e retiradas | [OpenAI Docs — Models][O1] | 2026-12-16 |
-| O2 | OpenAI — Plus, utilização partilhada e velocidade | [OpenAI Docs — Pricing][O2] | 2026-12-16 |
-| O3 | OpenAI — adequação do modelo ao trabalho | [OpenAI Docs — Model selection][O3] | 2026-12-16 |
-| O4 | OpenAI — Work e acesso local/cloud | [OpenAI Docs — Get started with Work][O4] | 2026-12-16 |
-| G1 | Gemini — AI Pro, modelos, pensamento e limites | [Gemini Apps Help — Limits & upgrades][G1] | 2026-12-16 |
-| G2 | Gemini — instruções de Gems (em transição para skills) | [Gemini Apps Help — Tips for custom Gems][G2] | 2026-12-16 |
-| G3 | Gemini — Deep Research e modelos admitidos | [Gemini Apps Help — Use Deep Research][G3] | 2026-12-16 |
-| G4 | Gemini — Gems e fontes (descontinuados em 2026-12-17) | [Gemini Apps Help — Use Gems][G4] | 2026-12-16 |
-| G5 | Gemini — transição de Gems para skills e datas | [Gemini Apps Help — About the transition from Gems to skills][G5] | 2026-12-16 |
-| G6 | Gemini — criar skills e anexar ficheiros de referência | [Gemini Apps Help — Create & manage skills][G6] | 2026-12-16 |
-| M1 | Microsoft — limites, créditos e benefício do titular | [Microsoft Support — AI credits and limits][M1] | 2026-12-16 |
-| M2 | Microsoft — aplicações incluídas no Familiar | [Microsoft Support — Copilot in Microsoft 365][M2] | 2026-12-16 |
-| M3 | Microsoft — modos de conversa | [Microsoft Support — Conversation modes][M3] | 2026-12-16 |
-| M4 | Microsoft — referência de 60 créditos/mês | [Microsoft Support — AI in Notepad, AI Credits][M4] | 2026-12-16 |
+| O1 | OpenAI — modelos, superfícies, esforço e retiradas | [OpenAI Docs — Models][O1] | 2026-12-27 |
+| O2 | OpenAI — planos, estimativas por cinco horas e utilização partilhada | [OpenAI Docs — Pricing][O2] | 2026-12-27 |
+| O3 | OpenAI — adequação do modelo ao trabalho | [OpenAI Docs — Model selection][O3] | 2026-12-27 |
+| O4 | OpenAI — Work, pastas do computador e tarefas na cloud | [OpenAI Docs — Use ChatGPT for work][O4] | 2026-12-27 |
+| G1 | Gemini — limites por plano e janela de contexto | [Gemini Apps Help — Limits & upgrades][G1] | 2026-12-27 |
+| G2 | Gemini — exemplos de instruções dos antigos Gems | [Gemini Apps Help — Tips for custom Gems][G2] | 2026-12-27 |
+| G3 | Gemini — Deep Research e modelos admitidos | [Gemini Apps Help — Use Deep Research][G3] | 2026-12-27 |
+| G4 | Gemini — Gems e diferenças entre tipos de conta | [Gemini Apps Help — Use Gems][G4] | 2026-12-27 |
+| G5 | Gemini — transição de Gems para skills e datas | [Gemini Apps Help — About the transition from Gems to skills][G5] | 2026-12-27 |
+| G6 | Gemini — criar skills e anexar ficheiros de referência | [Gemini Apps Help — Create & manage skills][G6] | 2026-12-27 |
+| M1 | Microsoft — limites, créditos e benefício do titular | [Microsoft Support — AI credits and limits][M1] | 2026-12-27 |
+| M2 | Microsoft — aplicações incluídas no Familiar | [Microsoft Support — Copilot in Microsoft 365][M2] | 2026-12-27 |
+| M3 | Microsoft — Copilot Chat com conta pessoal ou profissional | [Microsoft Support — Get started with Microsoft Copilot Chat][M3] | 2026-12-27 |
+| M4 | Microsoft — créditos de IA no Bloco de Notas | [Microsoft Support — AI in Notepad, AI Credits][M4] | 2026-12-27 |
 | C1 | Claude — Pro, sessão e limite semanal | [Claude Help — What is the Pro plan?][C1] | 2026-12-27 |
 | C2 | Claude — esforço e Thinking | [Claude Help — Model, effort and thinking][C2] | 2026-12-27 |
 | C3 | Claude — Cowork, acesso e permissões | [Claude Help — Get started with Cowork][C3] | 2026-12-27 |
@@ -145,7 +149,7 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 [O1]: https://learn.chatgpt.com/docs/models
 [O2]: https://learn.chatgpt.com/docs/pricing
 [O3]: https://learn.chatgpt.com/docs/model-selection
-[O4]: https://learn.chatgpt.com/docs/get-started-with-work
+[O4]: https://learn.chatgpt.com/docs/use-chatgpt-for-work
 [G1]: https://support.google.com/gemini/answer/16275805?hl=en
 [G2]: https://support.google.com/gemini/answer/15235603?hl=en
 [G3]: https://support.google.com/gemini/answer/15719111?hl=en
@@ -154,7 +158,7 @@ Se uma prioridade superior determinar a rota, não a substituir por uma opção 
 [G6]: https://support.google.com/gemini/answer/17094296?hl=en
 [M1]: https://support.microsoft.com/en-us/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions
 [M2]: https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-in-microsoft-365-personal-family-and-premium
-[M3]: https://support.microsoft.com/en-us/microsoft-copilot/conversation-modes-in-microsoft-copilot
+[M3]: https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-microsoft-365-copilot-chat
 [M4]: https://support.microsoft.com/en-us/windows/ai/ai-apps/enhance-your-writing-with-ai-in-notepad
 [C1]: https://support.claude.com/en/articles/8325606-what-is-the-pro-plan
 [C2]: https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings
